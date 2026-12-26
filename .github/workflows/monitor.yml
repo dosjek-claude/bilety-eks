@@ -1,7 +1,7 @@
 name: Bilety EKS
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "30 * * * *"
   workflow_dispatch:
     inputs:
       test_mail:
